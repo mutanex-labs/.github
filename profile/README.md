@@ -63,3 +63,10 @@ Mutanex Labs объединяет исследования, эксперимен
 <p align="center">
   <b>Создавать то, чего ещё нет.</b>
 </p>
+
+## Projects / Проекты
+
+- [GeoOSINT](https://github.com/mutanex-labs/geoosint): MCP server and local CLI for evidence-based geographic investigations.
+- [ChatBridge](https://github.com/mutanex-labs/ChatBridge): experimental Android assistant with on-device wake-word detection.
+
+Project contact / Связь по проектам: [cyberianin](https://github.com/cyberianin).
